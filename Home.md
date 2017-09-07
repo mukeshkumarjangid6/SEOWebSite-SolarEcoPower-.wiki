@@ -14,4 +14,4 @@
 ## * No Frames in webpages
 ## * Include Meta viewport, Doctype, Encoding
 ## * Specified Language for webpages
-## * Add Favicon
+## * Added Favicon Image
