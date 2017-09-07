@@ -11,6 +11,7 @@
 ## * Canonical TAG
 ## * Take care for Title, Meta description, Meta keywords, Headings
 ## * All images with ALT attribute
+## * Include Title Attribute in Anchor Tag
 ## * No Frames in webpages
 ## * Include Meta viewport, Doctype, Encoding
 ## * Specified Language for webpages
