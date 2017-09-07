@@ -1,5 +1,5 @@
 # Requirement Specification
-## This Website builds for Himanshu Brothers Corporation. The basic requirement to build this website to appear product on World Wide Web and change their business advertisement to digitalize
+## This Website builds for Himanshu Brothers Corporation. The basic requirement to build this website to explore Solar Eco Products on World Wide Web and change their business advertisement to digitalize
 # Functional Document
 ## This website fulfill requirement of Himanshu Brothers Corporation to display products of company, details of the company and contactable address. It also explore about Solar Eco Power
 # Technical Document
